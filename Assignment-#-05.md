@@ -26,3 +26,23 @@ class Program {
   }
 
 The str1 references a new String object that contains "hello". The String object's method never affects the data the String object contains, excluding the constructor.
+
+**mutable:-**
+
+         An mutable object is a kind of object whose state can be modified after it is created.  
+         adjective changeable, changing, variable, flexible, uncertain, volatile, inconsistent,undependable,  
+         inconstant, alterable.
+
+**Difference between Mutable objects and Immutable objects:-**
+	
+* Mutable objects have fields that can be changed, immutable objects have no fields that can be changed after the object is created.
+	
+* Immutable Object's state cannot be altered.
+
+for example String.
+
+String str= "abc";//a object of string is created
+str  = str + "def";// a new object of string is created and assigned to str
+
+
+
